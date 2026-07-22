@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment secrets
+.env
+server/.env
+client/.env
+
+# Generated files
+dist/
+client/dist/
+server/uploads/
+server/logs/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
